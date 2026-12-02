@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingBag, Menu, X, Phone, ShieldCheck, Sparkles } from 'lucide-react';
-import { useStore } from '../contexts/StoreContext';
+import { useStore } from './StoreContext';
 import BrandLogo from './BrandLogo';
 
 export default function Navbar() {
