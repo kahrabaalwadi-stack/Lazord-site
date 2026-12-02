@@ -11,8 +11,8 @@ import {
   Scale,
   Link as LinkIcon,
 } from 'lucide-react';
-import type { Category, Product, StoreSettings } from '../../types/jewelry';
-import { formatPrice, formatWeight, uploadFileToCloud } from '../../lib/formatters';
+import type { Category, Product, StoreSettings } from './jewelry';
+import { formatPrice, formatWeight, uploadFileToCloud } from './formatters';
 
 interface AdminProductsTabProps {
   products: Product[];
