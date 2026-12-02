@@ -6,7 +6,7 @@ import {
   useCallback,
   type ReactNode,
 } from 'react';
-import supabase from '../lib/supabase';
+import supabase from './supabase';
 import type { CartItem, Category, Product, StoreSettings } from '../types/jewelry';
 
 const FALLBACK_SETTINGS: StoreSettings = {
