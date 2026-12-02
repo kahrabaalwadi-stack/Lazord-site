@@ -9,16 +9,15 @@ import {
   ShoppingBag,
   Sparkles,
 } from 'lucide-react';
-import { useStore } from '../contexts/StoreContext';
-import Navbar from '../components/Navbar';
-import HeroSection from '../components/HeroSection';
-import CategoryShowcase from '../components/CategoryShowcase';
-import ProductCard from '../components/ProductCard';
-import ProductDetailModal from '../components/ProductDetailModal';
-import CartDrawer from '../components/CartDrawer';
-import BrandLogo from '../components/BrandLogo';
-import { formatWeight } from '../lib/formatters';
-
+import { useStore } from './StoreContext';
+import Navbar from './Navbar';
+import HeroSection from './HeroSection';
+import CategoryShowcase from './CategoryShowcase';
+import ProductCard from './ProductCard';
+import ProductDetailModal from './ProductDetailModal';
+import CartDrawer from './CartDrawer';
+import BrandLogo from './BrandLogo';
+import { formatWeight } from './formatters';
 export default function StorefrontPage() {
   const {
     settings,
