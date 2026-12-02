@@ -8,9 +8,8 @@ import {
   type ReactNode,
 } from 'react';
 import type { Session, User } from '@supabase/supabase-js';
-import supabase from '../lib/supabase';
-import type { AdminRoleType } from '../types/jewelry';
-
+import supabase from './supabase';
+import type { AdminRoleType } from './jewelry';
 interface AuthContextValue {
   user: User | null;
   session: Session | null;
