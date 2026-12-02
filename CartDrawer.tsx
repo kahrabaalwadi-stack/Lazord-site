@@ -11,9 +11,9 @@ import {
   Phone,
   FileText,
 } from 'lucide-react';
-import { useStore } from '../contexts/StoreContext';
-import { formatPrice, formatWeight, shouldDisplayProductPrice } from '../lib/formatters';
-import type { Order } from '../types/jewelry';
+import { useStore } from './StoreContext';
+import { formatPrice, formatWeight, shouldDisplayProductPrice } from './formatters';
+import type { Order } from './jewelry';
 
 export default function CartDrawer() {
   const {
