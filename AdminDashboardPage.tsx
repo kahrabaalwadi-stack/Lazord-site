@@ -12,16 +12,16 @@ import {
   Crown,
   ShieldCheck,
 } from 'lucide-react';
-import supabase from '../lib/supabase';
-import { useAuth } from '../contexts/AuthContext';
-import { useStore } from '../contexts/StoreContext';
-import type { AdminAccessRequest, AdminRoleRecord, Order } from '../types/jewelry';
-import BrandLogo from '../components/BrandLogo';
-import AdminOrdersTab from '../components/admin/AdminOrdersTab';
-import AdminProductsTab from '../components/admin/AdminProductsTab';
-import AdminCategoriesTab from '../components/admin/AdminCategoriesTab';
-import AdminSettingsTab from '../components/admin/AdminSettingsTab';
-import AdminRequestsTab from '../components/admin/AdminRequestsTab';
+import supabase from './supabase';
+import { useAuth } from './AuthContext';
+import { useStore } from './StoreContext';
+import type { AdminAccessRequest, AdminRoleRecord, Order } from './jewelry';
+import BrandLogo from './BrandLogo';
+import AdminOrdersTab from './AdminOrdersTab';
+import AdminProductsTab from './AdminProductsTab';
+import AdminCategoriesTab from './AdminCategoriesTab';
+import AdminSettingsTab from './AdminSettingsTab';
+import AdminRequestsTab from './AdminRequestsTab';
 
 type AdminTab = 'orders' | 'products' | 'categories' | 'settings' | 'admin_requests';
 
