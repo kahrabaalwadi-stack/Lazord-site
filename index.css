@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Tajawal', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #0A0A0C;
+    color: #FAF7F0;
+  }
+
+  h1, h2, h3, .font-serif-ar {
+    font-family: 'Amiri', serif;
+  }
+
+  .font-num {
+    font-family: 'Cormorant Garamond', 'Tajawal', serif;
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.7);
+}
+
+/* Gold Gradient Utilities */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5E6AD 0%, #D4AF37 48%, #AA8220 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #E6C762 0%, #D4AF37 50%, #B38922 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.25), 0 14px 36px -12px rgba(0, 0, 0, 0.75);
+}
+
+.ivory-surface {
+  background-color: #FAF7F0;
+  color: #0E0E11;
+}
