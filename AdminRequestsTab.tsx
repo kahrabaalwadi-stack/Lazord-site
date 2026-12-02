@@ -8,8 +8,8 @@ import {
   Crown,
   Mail,
 } from 'lucide-react';
-import type { AdminAccessRequest, AdminRoleRecord } from '../../types/jewelry';
-import { formatArabicDate } from '../../lib/formatters';
+import type { AdminAccessRequest, AdminRoleRecord } from './jewelry';
+import { formatArabicDate } from './formatters';
 
 interface AdminRequestsTabProps {
   requests: AdminAccessRequest[];
