@@ -1,10 +1,10 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider } from './contexts/AuthContext';
-import { StoreProvider } from './contexts/StoreContext';
-import ProtectedRoute from './components/ProtectedRoute';
-import StorefrontPage from './pages/StorefrontPage';
-import AdminLoginPage from './pages/AdminLoginPage';
-import AdminDashboardPage from './pages/AdminDashboardPage';
+import { AuthProvider } from './AuthContext';
+import { StoreProvider } from './StoreContext';
+import ProtectedRoute from './ProtectedRoute';
+import StorefrontPage from './StorefrontPage';
+import AdminLoginPage from './AdminLoginPage';
+import AdminDashboardPage from './AdminDashboardPage';
 
 export default function App() {
   return (
