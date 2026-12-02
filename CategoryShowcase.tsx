@@ -1,4 +1,4 @@
-import { useStore } from '../contexts/StoreContext';
+import { useStore } from './StoreContext';
 
 export default function CategoryShowcase() {
   const { categories, products, activeCategorySlug, setActiveCategorySlug } = useStore();
