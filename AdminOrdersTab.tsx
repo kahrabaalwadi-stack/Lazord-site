@@ -9,13 +9,13 @@ import {
   Edit3,
   Clock,
 } from 'lucide-react';
-import type { Order, OrderStatus } from '../../types/jewelry';
+import type { Order, OrderStatus } from './jewelry';
 import {
   formatArabicDate,
   formatPrice,
   formatWeight,
   ORDER_STATUS_META,
-} from '../../lib/formatters';
+} from './formatters';
 
 interface AdminOrdersTabProps {
   orders: Order[];
