@@ -10,10 +10,10 @@ import {
   Clock,
   AlertTriangle,
 } from 'lucide-react';
-import supabase from '../lib/supabase';
-import { signInWithGoogle } from '../lib/googleAuth';
-import { useAuth } from '../contexts/AuthContext';
-import { useStore } from '../contexts/StoreContext';
+import supabase from './supabase';
+import { useAuth } from './AuthContext';
+import { useStore } from './StoreContext';
+import BrandLogo from './BrandLogo';
 import BrandLogo from '../components/BrandLogo';
 
 type ViewMode = 'login' | 'request_access' | 'forgot_password';
