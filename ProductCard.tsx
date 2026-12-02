@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Scale, ShoppingBag, Eye, Images, Check, ChevronLeft, ChevronRight } from 'lucide-react';
 import type { Product } from '../types/jewelry';
-import { useStore } from '../contexts/StoreContext';
-import { formatPrice, formatWeight, shouldDisplayProductPrice } from '../lib/formatters';
+import type { Product } from './jewelry';
+import { useStore } from './StoreContext';
+import { formatPrice, formatWeight, shouldDisplayProductPrice } from './formatters';
 
 interface ProductCardProps {
   product: Product;
