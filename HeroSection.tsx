@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Award, Scale, Shield, ArrowLeft } from 'lucide-react';
-import { useStore } from '../contexts/StoreContext';
+import { useStore } from './StoreContext';
 
 export default function HeroSection() {
   const { settings } = useStore();
