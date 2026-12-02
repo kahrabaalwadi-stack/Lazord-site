@@ -11,8 +11,8 @@ import {
   ZoomIn,
   MessageCircle,
 } from 'lucide-react';
-import { useStore } from '../contexts/StoreContext';
-import { formatPrice, formatWeight, shouldDisplayProductPrice } from '../lib/formatters';
+import { useStore } from './StoreContext';
+import { formatPrice, formatWeight, shouldDisplayProductPrice } from './formatters';
 
 export default function ProductDetailModal() {
   const { selectedProduct, setSelectedProduct, settings, addToCart } = useStore();
