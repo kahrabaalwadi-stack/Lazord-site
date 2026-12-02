@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Save, Upload, Eye, EyeOff } from 'lucide-react';
-import type { StoreSettings } from '../../types/jewelry';
-import { uploadFileToCloud } from '../../lib/formatters';
+import type { StoreSettings } from './jewelry';
+import { uploadFileToCloud } from './formatters';
 
 interface AdminSettingsTabProps {
   settings: StoreSettings;
