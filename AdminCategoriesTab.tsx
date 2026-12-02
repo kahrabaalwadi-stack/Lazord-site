@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Plus, Edit3, Trash2, Upload, X } from 'lucide-react';
-import type { Category } from '../../types/jewelry';
-import { uploadFileToCloud } from '../../lib/formatters';
+import type { Category } from './jewelry';
+import { uploadFileToCloud } from './formatters';
 
 interface AdminCategoriesTabProps {
   categories: Category[];
